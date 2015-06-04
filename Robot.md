@@ -50,7 +50,9 @@ Offset will shift the physical origin point for the robot relative to the origin
 - Robot.offset.x - Distance to shift on the x axis
 - Robot.offset.y - Distance to shift on the y axis
 - Robot.offset.z - Distance to shift on the z axis
+
 _____
+
 #### Robot.orientation {pitch: n, roll: n, yaw: n}
 Orientation will rotate the robot's axes relative to the global coordinate space without affecting the position of the end effectors. This is useful for making the robot tilt, roll or twist without repositioning the end effectors.
 - Robot.orientation.tilt - Rotation about the x axis in radians
