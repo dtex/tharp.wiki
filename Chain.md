@@ -8,7 +8,9 @@ A Tharp chain will Wrap the actuators so that we have all the info and methods w
 - **opts.actuators** {Servos, Servo.Array, Array of Servo Objects, or a Servos initialization array} The object or device array that contains the chain's actuators, or an array of Servo opts to create a new Servos() object [Required]
 - **opts.chainType** {String}: One of the pre-defined leg types described in the readme. Don't see your system type? Open an issue, or better yet make a Pull Request! [Required]
 - **opts.segments** {Object}: An object with the segment names and lengths for our system. These names vary with the chainType [Required]
-- **opts.origin** {Array}: A three-tuple representing the x, y and z offset of the chain's origin point from the robot's origin point.
+- **opts.origin** {Object}: The x, y and z offset of the chain's origin point from the robot's origin point.
+[Optional. Default: [{x: 0, y:0 , z: 0}] ]
+- **opts.position** {Object}: The initial x, y and z position of the chain's end effector.
 [Optional. Default: [{x: 0, y:0 , z: 0}] ]
 - **opts.require** {Boolean}: If true then calls to Robot.render() will error if this chain cannot be solved for the given position. [Optional. Default: true]
 
