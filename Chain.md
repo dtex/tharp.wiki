@@ -49,7 +49,7 @@ frontRight.render({
   position: { x: 12.5, y: -4, z: 8.2 }
 });
 ````
-
+_____
 #### **Chain.solve(opts)**
 Find the angles needed to position the end effector at a desired point. The angles are written to chain.position.
 
@@ -68,7 +68,7 @@ var angles = frontRight.solve({
 });
 // returns th[0.4, -0.2, 0.8]
 ````
-
+_____
 #### **Chain.eePosition**
 Find an end effector's position relative to the kinematic chain origin
 - **@param {Object} opts** Options: {position[, origin][, orientation] }
