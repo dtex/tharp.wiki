@@ -1,4 +1,4 @@
-## Robot Contructor
+### Robot Constructor
 
 #### **new Tharp.Robot(opts)**
 
@@ -24,8 +24,9 @@ A Tharp Robot() will group chains, giving you a single object for managing the r
    robotType: "hexapod"
  });
  ````
+_____
 
-## Robot Methods
+### Robot Methods
 
 #### Robot.render(opts)
 Robot.render() will solve and render (if possible) the chains associated with the robot. You can also update the orientation and offset when calling this method. If any of the required chains do not have a solution, an error will be returned and none of the chains will be rendered.
@@ -40,14 +41,16 @@ Robot.render() will solve and render (if possible) the chains associated with th
  - **opts.offset.y** {Number} Chassis offset on the Y axis
  - **opts.offset.z** {Number} Chassis offset on the Z axis
 
-## Robot Properties
+_____
+
+### Robot Properties
 
 #### Robot.offset {x: n, y: n, z: n}
 Offset will shift the physical origin point for the robot relative to the origin point for the global coordinate system. This is helpful for making to robot lean or raise up without repositioning the end effectors.
 - Robot.offset.x - Distance to shift on the x axis
 - Robot.offset.y - Distance to shift on the y axis
 - Robot.offset.z - Distance to shift on the z axis
-
+_____
 #### Robot.orientation {pitch: n, roll: n, yaw: n}
 Orientation will rotate the robot's axes relative to the global coordinate space without affecting the position of the end effectors. This is useful for making the robot tilt, roll or twist without repositioning the end effectors.
 - Robot.orientation.tilt - Rotation about the x axis in radians
