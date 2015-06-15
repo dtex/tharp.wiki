@@ -5,7 +5,7 @@ _____
 ### Tharp Classes
 
 #### **[Tharp.Chain()](chain)**
-A Tharp chain will Wrap the actuators so that we have all the info and methods we need to define and solve for our the kinematic chain. [More info](chain)
+A Tharp chain will Wrap the actuators so that we have all the info and methods we need to define and solve for a single kinematic chain. [More info](chain)
 _____
 #### **[Tharp.Robot()](robot)**
 A Tharp Robot() will group chains, giving you a single object for managing the robot's orientation and making sure that all required chains can be solved before rendering the movement. [More info](robot)
@@ -13,10 +13,10 @@ _____
 ### Tharp Helper Methods
 
 #### **Tharp.radToDeg(radians)**
-Returns degrees
+Converts radians to degrees
 _____
 #### **Tharp.degToRad(degrees)**
-Returns radians
+Converts degrees to radians
 _____
 #### **Tharp.solveAngle(a, b, c)**
 Given three sides this will solve a triangle using law of cosines
