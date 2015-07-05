@@ -2,7 +2,7 @@
 
 #### **new Tharp.Robot(opts)**
 
-A Tharp Robot() will group chains, giving you a single object for managing the robot's orientation and making sure that all required chains can be solved before rendering the movement.
+A Tharp Robot() will group chains, give you a single object for managing the robot's orientation and make sure that all required chains can be solved before rendering the movement.
 
 **@param {Object} opts** Options
 - **opts.chains** {Array of Tharp.Chains()}: The chains in the robot.
