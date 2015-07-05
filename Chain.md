@@ -10,7 +10,7 @@ A Tharp chain will Wrap the actuators so that we have all the info and methods w
 - **opts.segments** {Object}: An object with the segment names and lengths for our system. These names vary with the chainType [Required]
 - **opts.origin** {Array} [x, y, z]: The x, y and z offset of the chain's origin point from the robot's origin point.
 [Optional. Default: [0, 0, 0] ]
-- **opts.position** {Array} [x, y, z]: The initial x, y and z position of the chain's end effector.
+- **opts.startAt** {Array} [x, y, z]: The initial x, y and z position of the chain's end effector.
 [Optional. Default: [0, 0, 0] ]
 - **opts.require** {Boolean}: If true then calls to Robot.render() will error if this chain cannot be solved for the given position. [Optional. Default: true]
 
