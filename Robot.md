@@ -1,5 +1,7 @@
 ### Robot Constructor
 
+![Handstand Robot](https://raw.githubusercontent.com/dtex/tharp/master/assets/handstand-bot.png)
+
 #### **new Tharp.Robot(opts)**
 
 A Tharp Robot() will group chains, give you a single object for managing the robot's orientation and make sure that all required chains can be solved before rendering the movement.
