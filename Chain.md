@@ -1,10 +1,10 @@
 ## Chain Contructor
 
+![Grabbers Robots](https://raw.githubusercontent.com/dtex/tharp/master/assets/grabbers-bot.png)
+
 #### **new Tharp.Chain(opts)**
 
 A Tharp chain will Wrap the actuators so that we have all the info and methods we need to define and solve for our the kinematic chain.
-
-![Grabbers Robots](https://raw.githubusercontent.com/dtex/tharp/master/assets/grabbers-bot.png)
 
 **@param {Object} opts** Options
 - **opts.actuators** {Servos, Servo.Array, Array of Servo Objects, or a Servos initialization array} The object or device array that contains the chain's actuators, or an array of Servo opts to create a new Servos() object [Required]
