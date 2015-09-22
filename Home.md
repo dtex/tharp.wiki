@@ -1,5 +1,7 @@
 Tharp is an inverse kinematics solver and robot controller for Johnny-Five. Tharp makes hard things easy.
 
+![Big Robot](https://raw.githubusercontent.com/dtex/tharp/master/assets/big-bot.png)
+
 ### Getting Started
  1. Assemble your robot
  * Align and limit your servos
