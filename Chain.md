@@ -4,6 +4,8 @@
 
 A Tharp chain will Wrap the actuators so that we have all the info and methods we need to define and solve for our the kinematic chain.
 
+![Grabbers Robots](https://raw.githubusercontent.com/dtex/tharp/master/assets/grabbers-bot.png)
+
 **@param {Object} opts** Options
 - **opts.actuators** {Servos, Servo.Array, Array of Servo Objects, or a Servos initialization array} The object or device array that contains the chain's actuators, or an array of Servo opts to create a new Servos() object [Required]
 - **opts.chainType** {String}: One of the pre-defined leg types described in the readme. Don't see your system type? Open an issue, or better yet make a Pull Request! [Required]
