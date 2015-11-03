@@ -17,7 +17,7 @@ You are now at the point where you can pass in an array of positions to Robot["@
 
 You should now be able to create your animation sequences and control your robot. Don't feel like creating your own animation sequences? Check the list of predefined robot control programs below. If your robot is not listed, I'm happy to add it but I need hardware so that would have to be worked out.
 
-### Predefined robot control programs
+### Predefined robots
 <table>
 <tr>
 <td>
