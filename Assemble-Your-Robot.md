@@ -2,4 +2,4 @@ Follow the manufacturers instructions for assembling your robot. Note that when 
 
 Video showing max range of motion.
 
-[Get Oriented](Coordinate-Space) :Previous - Next: [Align Your Servos](Align-Your-Servos)
+Previous: [Get Oriented](Coordinate-Space) - [Align Your Servos](Align-Your-Servos): Next
