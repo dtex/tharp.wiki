@@ -1,3 +1,5 @@
 Follow the manufacturers instructions for assembling your robot. Note that when you install the actuators take every effort to ensure that the actuator is positioned  in such a way that the joint will be allowed the maximum range of motion. You do not need to worry about reconciling joint coordinate space with your robot or global coordinate space, we'll take care of that in code later. Just make sure you get that max range of motion.
 
 Video showing max range of motion.
+
+ - Next: [Align Your Servos](Align-Your-Servos)
