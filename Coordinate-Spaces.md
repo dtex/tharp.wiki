@@ -1,10 +1,10 @@
 It's important to understand the three different coordinate systems we use when talking about robots in Tharp.
 
-## Joint Coordinates ##
-Joint coordinates are expressed as the angle of each joint in a chain and the length of each segment between those joints. x
+## Joint Coordinate System ##
+Joint coordinates define the end effector position by the angle of each joint and the length of each segment in a chain. 
 
-## Robot Coordinates ##
+## Robot Coordinate System ##
 
-## Global Coordinates ##
+## Global Coordinate System ##
 
 Next: [Assemble Your Robot](Assemble-Your-Robot)
