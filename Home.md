@@ -5,7 +5,7 @@ Tharp is an inverse kinematics solver and robot controller for Johnny-Five. Thar
 ### Getting Started
  1. [Get Oriented](Coordinate-Spaces)
  * [Assemble your robot](Assemble-Your-Robot)
- * Align and limit your servos
+ * Align and limit your actuators
  * Define your chains
  * Define your robot
 
