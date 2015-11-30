@@ -13,7 +13,9 @@ Global coordinates define a position using an X, Y and Z value (a 3-tuple) on a 
 ![Global Coordinate Space](https://raw.githubusercontent.com/dtex/tharp/master/assets/globalcs.png)
 
 ## Robot Coordinate System ##
-Robot Coordinates also define a position using X, Y, and Z values, but the coordinate grid has its origin at some arbitrary point on the robot. As the robot rotates or moves, the coordinate grid rotate and moves with it.
+Robot Coordinates also define a position using X, Y, and Z values, but the coordinate grid has its origin at some arbitrary point on the robot. As the robot rotates or moves, the coordinate grid rotate and moves with it. Positive X values are always to the right, positive Y values are always to the front and so on.
 
 ![Robot Coordinate Space](https://raw.githubusercontent.com/dtex/tharp/master/assets/robotcs.png)
 Next: [Assemble Your Robot](Assemble-Your-Robot)
+
+For most of our work with Thrap we will always be working in robot coordinate space. Later, when we need to interact with things other than our robot, we will be mapping robot coordinate space onto the global coordinate space but that mapping is handled outside of Tharp.
