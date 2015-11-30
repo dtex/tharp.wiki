@@ -17,6 +17,6 @@ Robot Coordinates also define a position using X, Y, and Z values, but the coord
 
 ![Robot Coordinate Space](https://raw.githubusercontent.com/dtex/tharp/master/assets/robotcs.png)
 
-For most of our work with Thrap we will always be working in robot coordinate space. Later, when we need to interact with things other than our robot, we will be mapping robot coordinate space onto the global coordinate space but that mapping is handled outside of Tharp.
+For most of our work with Tharp we will be working in robot coordinate space. Later, when we need to interact with things other than our robot, we will be mapping robot coordinate space onto the global coordinate space but that mapping is handled outside of Tharp.
 
 Next: [Assemble Your Robot](Assemble-Your-Robot)
