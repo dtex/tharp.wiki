@@ -1,4 +1,4 @@
-Some robots may come preassembled. For those that do not, follow the manufacturers instructions for assembling your robot. When installing the actuators you should make every effort to ensure that it is positioned in such a way that the joint will be allowed the maximum range of motion. First make sure your servo is centered. This script can help with that.
+Some robots may come preassembled. For those that do not, follow the manufacturer's instructions for assembling your robot. When installing the actuators you should make every effort to ensure that it is positioned in such a way that the joint will be allowed the maximum range of motion. First make sure your servo is centered. This script can help with that.
 
 ### center.js
 ````javascript
