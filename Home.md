@@ -8,6 +8,7 @@ To get enjoyment out of Tharp you should be comfortable with Javascript, node.js
 ### Getting Started
  1. [Get Oriented](Coordinate-Spaces)
  * [Assemble your robot](Assemble-Your-Robot)
+ * [Set your servo ranges](Set-Your-Servo-Ranges)
  * Align and limit your actuators
  * Define your chains
  * Define your robot
