@@ -2,6 +2,9 @@ Tharp is an inverse kinematics solver and robot controller for Johnny-Five. Thar
 
 ![Big Robot](https://raw.githubusercontent.com/dtex/tharp/master/assets/big-bot.png)
 
+### Things To Know
+To get enjoyment out of Tharp you should be comfortable with Javascript, node.js, npm, and johnny-five. You do not need to know much about robotics, robot gaits, linear algebra or trigonometry unless you will be adding your own chain types or robots.
+
 ### Getting Started
  1. [Get Oriented](Coordinate-Spaces)
  * [Assemble your robot](Assemble-Your-Robot)
