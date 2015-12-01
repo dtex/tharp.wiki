@@ -1,0 +1,1 @@
+There is a good chance that you will want to limit the range of your servos to avoid having your chains (legs, arms, whatever) hit other parts of the robot. First we are going to set the range without regard to our global coordinate space. We will figure that part out later.
