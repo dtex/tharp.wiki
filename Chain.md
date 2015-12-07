@@ -9,7 +9,7 @@ A Tharp chain will Wrap the actuators so that we have all the info and methods w
 **@param {Object} opts** Options
 - **opts.actuators** {Servos, Servo.Array, Array of Servo Objects, or a Servos initialization array} The object or device array that contains the chain's actuators, or an array of Servo opts to create a new Servos() object [Required]
 - **opts.chainType** {String}: One of the pre-defined leg types described in the readme. Don't see your system type? Open an issue, or better yet make a Pull Request! [Required]
-- **opts.segments** {Array}: An array with the segment lengths of our system.  [Required]
+- **opts.links** {Array}: An array with the link lengths of our system.  [Required]
 - **opts.origin** {Array} [x, y, z]: The x, y and z offset of the chain's origin point from the robot's origin point.
 [Optional. Default: [0, 0, 0] ]
 - **opts.startAt** {Array} [x, y, z]: The initial x, y and z position of the chain's end effector.
@@ -29,7 +29,7 @@ var frontRight = new tharp.Chain({
   ],
   chainType: "ZYY",
   origin: [4.25, 2.875, 8.15],
-  segments: [1.25, 7.6125, ]
+  links: [1.25, 7.6125, ]
 });
 ````
 
