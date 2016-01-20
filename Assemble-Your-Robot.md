@@ -1,6 +1,6 @@
 Some robots may come preassembled. For those that do not, follow the manufacturer's instructions for assembling your robot. When installing the actuators you should make every effort to ensure that they are positioned in such a way that the joint will be allowed the maximum range of motion. First make sure your servo is centered. There is a script in the utils folder that can help with that.
 
-To set a servo attached to pin 11 to the middle of its range run this command:
+To set a servo attached to pin 11 to the middle of its range run this command from the Tharp directory:
 ````bash
 $ node utils/center 11
 ````
