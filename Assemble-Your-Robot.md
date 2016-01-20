@@ -10,4 +10,6 @@ Once your servo is centered you can align it for mounting.
 
 In the example on the left the servo has been installed with 90° (center on a 180° servo) at a right angle to the robot. This leaves some of the servo's range unusable and other areas unreachable. In the example on the right however the servo is centered in the ideal range which gives us more freedom of movement.
 
+It is totally okay to disregard the fact that your servo, when set to 90 degrees, does not align properly with the global coordinate space. We'll address that later.
+
 Previous: [Get Oriented](Coordinate-Spaces) - Next: [Set Your Servo Ranges](Set-Your-Servo-Ranges)
