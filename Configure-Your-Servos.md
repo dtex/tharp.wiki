@@ -8,7 +8,7 @@ Again, we have an app in the Tharp/utils directory that can help with that. Use 
 ````bash
 $ node configure 11
 ````
-will run you through the step to configure the servo attached to pin 11 and will spit out the configuration object for you to use in your code. 
+will run you through a wizard to configure the servo attached to pin 11 and will spit out the configuration object for you to use in your code. 
 
 
 Previous: [Assemble Your Robot](Assemble-Your-Robot) - Next: [???](???)
