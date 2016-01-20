@@ -4,15 +4,11 @@ There are a few steps to properly configuring you servos:
 * Make sure that the servo is moving in the right direction
 * Align the servo in the global coordinate space
 
-### range.js
-````javascript
-var five = require("johnny-five");
-var board = new five.Board();
-
-board.on("ready", function() {
-  var servo = new five.Servo(process.argv[2]);
-  
-});
+Again, we have an app in the Tharp/utils directory that can help with that. Use the configure.js app found in the Tharp/utils directory. For example:
+````bash
+$ node configure 11
 ````
+will run you through the step to configure the servo attached to pin 11 and will spit out the configuration object for you to use in your code. 
+
 
 Previous: [Assemble Your Robot](Assemble-Your-Robot) - Next: [???](???)
