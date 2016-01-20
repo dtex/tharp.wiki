@@ -1,4 +1,8 @@
-There is a good chance that you will want to limit the range of your servos to avoid having your chains (legs, arms, whatever) hit other parts of the robot. First we are going to set the range without regard to our global coordinate space. Here is a script that will help you find your ranges:
+There are a few steps to properly configuring you servos:
+* Find the servos' lower limits
+* Find the servos' upper limits
+* Make sure that the servo is moving in the right direction
+* Align the servo in the global coordinate space
 
 ### range.js
 ````javascript
