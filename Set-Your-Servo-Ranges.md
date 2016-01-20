@@ -10,3 +10,5 @@ board.on("ready", function() {
   
 });
 ````
+
+Previous: [Assemble Your Robot](Coordinate-Spaces) - Next: [Set Your Servo Ranges](Set-Your-Servo-Ranges)
