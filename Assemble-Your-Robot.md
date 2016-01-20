@@ -12,4 +12,4 @@ In the example on the left the servo has been installed with 90° (center on a 1
 
 It is totally okay to disregard the fact that your servo, when set to 90 degrees, does not align properly with the global coordinate space. We'll address that later.
 
-Previous: [Get Oriented](Coordinate-Spaces) - Next: [Set Your Servo Ranges](Set-Your-Servo-Ranges)
+Previous: [Get Oriented](Coordinate-Spaces) - Next: [Configure Your Servos](Configure-Your-Servos)
